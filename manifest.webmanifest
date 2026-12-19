@@ -1,0 +1,17 @@
+{
+  "name": "Rover su Marte e sulla Luna",
+  "short_name": "Rover",
+  "description": "Guida il rover, vola con la navicella ed esplora il sistema solare.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#140b14",
+  "theme_color": "#140b14",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
